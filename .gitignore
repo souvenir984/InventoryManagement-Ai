@@ -1,0 +1,28 @@
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Frontend Ignored Files (Falls back to Frontend/.gitignore)
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/.env
+Frontend/*.local
+
+# Backend Ignored Files (Falls back to Backend/.gitignore)
+Backend/venv/
+Backend/.venv/
+Backend/env/
+Backend/ENV/
+Backend/__pycache__/
+Backend/*.py[cod]
+Backend/sql_app.db
+Backend/.env
+Backend/*.local
